@@ -106,10 +106,11 @@ def main():
 
     for user in not_following_back:
         unfollow_user(user)
-        time.sleep(1)  # 1-second delay to avoid rate limit
+        time.sleep(10)  # ⏱️ 10-second delay added here to avoid shadowban
 
 if __name__ == "__main__":
     main()
+
 ```
 
 ---
@@ -183,10 +184,12 @@ def main():
 
     for user in followers:
         follow_user(user)
-        time.sleep(1)  # 1-second delay to avoid rate limit
+        time.sleep(10)  # ⏱️ 10-second delay added here to prevent shadowban/rate limit
 
 if __name__ == "__main__":
     main()
+
+
 ```
 
 ---
