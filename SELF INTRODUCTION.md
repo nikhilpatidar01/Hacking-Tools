@@ -6,3 +6,4 @@
  My strengths are that I am a hardworking and self-motivated person, and I have strong communication skills. I am a quick learner.  
  My short-term goal is to get a job in a reputed company, and my long-term goal is to achieve a good position like yours, where I can build my career and help the organization as well.  
  That's all about me. Thank you very much.)
+---
