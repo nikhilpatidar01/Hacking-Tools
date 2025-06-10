@@ -1,5 +1,5 @@
 
-# 🚀 GitHub Auto Unfollow & Auto Follow Script Guide (Easy English)
+# 🚀 GitHub Auto Unfollow & Auto Follow Script Guide 
 
 ---
 
