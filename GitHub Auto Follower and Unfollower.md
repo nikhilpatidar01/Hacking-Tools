@@ -1,29 +1,33 @@
 
-## 🔧 **Step 1: Python Install karo (Windows par)**
-
-Agar aapke system me Python install nahi hai:
-
-1. **Python download karo:**
-   👉 [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/)
-
-2. Installer run karo:
-
-   * **IMPORTANT:** "Add Python to PATH" ka checkbox tick karo.
-   * Fir "Install Now" pe click karo.
-
-3. Installation complete hone ke baad, Command Prompt (`cmd`) open karo aur check karo:
-
-   ```bash
-   python --version
-   ```
-
-   Agar version dikh raha hai (jaise `Python 3.13.4`), to installation successful hai ✅
+# 🚀 GitHub Auto Unfollow & Auto Follow Script Guide (Easy English)
 
 ---
 
-## 📦 **Step 2: Required Python Library Install karo**
+## 🔧 Step 1: Install Python (for Windows)
 
-Command Prompt (`cmd`) me ye command run karo:
+If Python is not already installed on your system:
+
+1. Download Python from the official site:
+   👉 [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/)
+
+2. Run the installer:
+
+   * ✅ Make sure to **check** the option: “**Add Python to PATH**”
+   * ✅ Then click on "**Install Now**"
+
+3. After installation, open **Command Prompt** and verify:
+
+```bash
+python --version
+```
+
+If it shows something like `Python 3.13.4`, then installation was successful ✅
+
+---
+
+## 📦 Step 2: Install Required Python Library
+
+Run this command in **Command Prompt** to install the `requests` library:
 
 ```bash
 pip install requests
@@ -31,35 +35,33 @@ pip install requests
 
 ---
 
-## 🔐 **Step 3: GitHub Personal Access Token banao**
+## 🔐 Step 3: Generate Your GitHub Personal Access Token
 
-1. GitHub par jao: [https://github.com/settings/tokens](https://github.com/settings/tokens)
+1. Go to GitHub token page:
+   👉 [https://github.com/settings/tokens](https://github.com/settings/tokens)
 
-2. **“Fine-grained token”** banao
+2. Create a new **Fine-grained token**
 
-3. Permissions me:
+3. During token creation, select these permissions:
 
-   * `read:user` ✅
-   * `user:follow` ✅
+   * ✅ `read:user`
+   * ✅ `user:follow`
 
-4. Token copy karo aur safe jagah rakh lo (ye script me use hoga)
+4. Copy the token and **keep it safe** — you will need it in the scripts.
 
 ---
 
-## 💻 **Step 4: Unfollowed My Following not follow back **
+## 💻 Step 4: Auto Unfollow Users Who Don’t Follow Back
 
-**Notepad** ya **VS Code** open karo, aur yeh code paste karo:
-```
-github_unfollow.py
-```
+Create a file named `github_unfollow.py` and paste the following code:
 
-```bash
+```python
 import requests
 import time
 
-# ✅ Replace with your GitHub username and personal access token
-USERNAME = "nikhilpatidar01" //Username Self Token Genrated
-TOKEN = "ghp_your_actual_token_here"  // Add Githube Developer Genrate Token
+# ✅ Your GitHub username and token
+USERNAME = "nikhilpatidar01"
+TOKEN = "ghp_your_actual_token_here"  # Replace with your real token
 
 BASE_URL = "https://api.github.com"
 HEADERS = {
@@ -91,10 +93,10 @@ def unfollow_user(username):
         print(f"❌ Failed to unfollow {username}: {response.status_code}")
 
 def main():
-    print("🔁 Fetching following list...")
+    print("🔁 Getting your following list...")
     following = get_paginated_users(f"{BASE_URL}/users/{USERNAME}/following")
 
-    print("🔁 Fetching followers list...")
+    print("🔁 Getting your followers list...")
     followers = get_paginated_users(f"{BASE_URL}/users/{USERNAME}/followers")
 
     not_following_back = [user for user in following if user not in followers]
@@ -104,42 +106,45 @@ def main():
 
     for user in not_following_back:
         unfollow_user(user)
-        time.sleep(1)  # Wait 1 second between unfollows to avoid hitting rate limit
+        time.sleep(1)  # 1-second delay to avoid rate limit
 
 if __name__ == "__main__":
     main()
-
 ```
 
 ---
-## 💾 Step 5: Script ko Save karo
 
-* Save karo as: `github_unfollow.py`
-* Location: Desktop ya kisi folder me
+## 💾 Step 5: Save the Script
+
+* Save the file as `github_unfollow.py`
+* Save it in a known location like `Desktop`
 
 ---
 
-## ▶️ Step 6: Script run karo
+## ▶️ Step 6: Run the Script
 
-Command Prompt open karo aur us folder me jao jahan script save ki:
+Open **Command Prompt**, go to the script location and run:
 
 ```bash
 cd Desktop
 python github_unfollow.py
 ```
 
+It will start unfollowing users who didn’t follow you back.
+
 ---
-## 🔧 Gitube Follow user Particuler Githube User List
-```
-github_auto_follow.py
-```
-```bash
+
+## 🤝 Step 7: Auto-Follow Someone's Followers
+
+If you want to follow **another user’s followers**, create another script named `github_auto_follow.py` and paste this code:
+
+```python
 import requests
 import time
 
-# ✅ Replace with your GitHub username and personal access token
+# ✅ Your GitHub username and token
 USERNAME = "nikhilpatidar01"
-TOKEN = "ghp_your_actual_token_here"  # 🔒 Don't share it with anyone
+TOKEN = "ghp_your_actual_token_here"  # Replace with your real token
 
 BASE_URL = "https://api.github.com"
 HEADERS = {
@@ -147,7 +152,6 @@ HEADERS = {
     "Authorization": f"token {TOKEN}"
 }
 
-# 🔁 Get all followers of the target user
 def get_followers(target_user):
     followers = []
     page = 1
@@ -164,7 +168,6 @@ def get_followers(target_user):
         page += 1
     return followers
 
-# 🟢 Follow a user
 def follow_user(username):
     url = f"{BASE_URL}/user/following/{username}"
     response = requests.put(url, headers=HEADERS)
@@ -173,20 +176,26 @@ def follow_user(username):
     else:
         print(f"❌ Failed to follow {username}: {response.status_code}")
 
-# 🚀 Main function
 def main():
-    target_user = input("👉 Enter GitHub username whose followers you want to follow: ").strip()
+    target_user = input("👉 Enter the GitHub username whose followers you want to follow: ").strip()
     followers = get_followers(target_user)
     print(f"\n📊 Total followers found: {len(followers)}\n")
 
     for user in followers:
         follow_user(user)
-        time.sleep(1)  # Respect GitHub API rate limits
+        time.sleep(1)  # 1-second delay to avoid rate limit
 
 if __name__ == "__main__":
     main()
-
-
 ```
 
+---
 
+### ✅ Result:
+
+You now have **two working scripts**:
+
+* `github_unfollow.py` → Unfollow users who don’t follow you back
+* `github_auto_follow.py` → Auto-follow someone else's followers
+
+---
