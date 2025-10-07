@@ -19,7 +19,7 @@ It helps you uncover hidden URLs, endpoints, parameters, and resources directly 
 ---
 
 ## 🚀 How to Use
-1. Copy the **bookmarklet code** from [`cyberfinder.js`](https://github.com/nikhilpatidar01/Hacking-Tools/blob/Master/05.%20Bookmarklet%20on%20Browser/All%20Javascript%20Code/cyberfinder.js)  
+1. Copy the **bookmarklet code** from [`cyberfinder.js`](https://github.com/nikhilpatidar01/Hacking-Tools/blob/Master/05.%20Bookmarklet%20on%20Browser/All%20Javascript%20Code/CyberFinder.js)  
 2. Create a new bookmark in your browser  
 3. Paste the code in the **URL field** (make sure it starts with `javascript:`)  
 4. Visit any target site → Click the bookmark → **CYBERFINDER panel opens at the bottom**  
