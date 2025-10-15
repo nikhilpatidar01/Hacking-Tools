@@ -80,9 +80,7 @@ Feb 2013 – Jan 2015
 ### Education
 
 Bachelor of Commerce (B.Com)
-
 Devi Ahilya Vishwavidyalaya (DAVV), Indore
-
 2019 – 2022
 
 ### Research / CVEs
