@@ -1,12 +1,11 @@
-Yahaan image ki text ko extract karke diya ja raha hai:
 
-### Sachin's Resume
+### Nikhil's Resume
 
-Sachin Verma
+Nikhil Patidar
 
 Offensive Security Principal Consultant  
-vsachin168@gmail.com | linkedin.com/in/vsachin168  
-Indore, India | +91 9977747168  
+nikhilpatidar132@gmail.com | linkedin.com/in/nikhilpatidar01  
+Indore, India | +91 7489306252  
 
 #### Professional Summary
 
@@ -77,13 +76,12 @@ Feb 2013 – Jan 2015
 - Red Team & Social Engineering: Phishing toolkits, badge cloning hardware/software, lateral movement frameworks
 - Development & Reverse Engineering: Secure code review, decompilers, reverse engineering tools
 
-Yahaan image se text extract karke diya gaya hai:
 
 ### Education
 
-Bachelor of Computer Application (BCA)  
-Dr. C.V. Raman University, Indore  
-2009 – 2012
+Bachelor of Commerce (B.Com)
+Devi Ahilya Vishwavidyalaya (DAVV), Indore
+2019 – 2022
 
 ### Research / CVEs
 
