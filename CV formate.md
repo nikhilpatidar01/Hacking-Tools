@@ -83,6 +83,11 @@ Feb 2013 – Jan 2015
 - Devi Ahilya Vishwavidyalaya (DAVV), Indore
 - 2019 – 2022
 
+Bachelor of Commerce (B.Com)  
+Devi Ahilya Vishwavidyalaya (DAVV), Indore  
+2019 – 2022
+
+
 ### Research / CVEs
 
 - CVE-2021-27131: Stored Cross-Site Scripting (XSS) in Moodle 3.10.1
