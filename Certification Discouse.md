@@ -84,3 +84,29 @@ CRT (CREST Registered Tester) and CPSA (CREST Practitioner Security Analyst) are
 | **Target Audience** | New/potential pentesters                     | Practicing pentesters aiming for senior roles             |
 
 ---
+
+
+# Certification Comparison Table
+
+| Certification     | Fees / Discount Info                      | Exam Format & Details                                                                                          | Extra Notes / Job Scope                        |
+|-------------------|-------------------------------------------|----------------------------------------------------------------------------------------------------------------|------------------------------------------------|
+| OSCP              | ₹1,54,231 ($1749), Discount pe approx ₹1,18,000 | Practical exam, MNC/interview ke liye best, Resume me strong impact, Long term advantage                        | Multinational company me jaana ho toh highly recommended; depend karta hai aapke interview skills par bhi |
+| CPSA (CREST)      | $400 (approx ₹33,000)                    | MCQ theory exam, 120 questions, 2 hours, 70% pass, Closed book, Hand-to-hand result, e-certificate             | Entry-level, Company ko immediately certificate milta hai, HR friendly, foundation ke liye sahi            |
+| CRT (CREST)       | $400 (kabhi offer par 20%-25% off)        | Practical exam, 4 hours, Google allowed nahi, Self-notes allowed, Per attempt/re-attempt, Kali Linux provided   | Intermediate level, Lab environment, Discount sale pe milta hai, CPSA required                             |
+| eWPTX (PortSwigger) | $199 (2 attempts, Black Friday pe best price) | Hands-on lab (PortSwigger), OWASP Juice Shop, 45 MCQ, Open book, Attempt anytime, 14 din mein ek free retake    | Sir ne recommend kiya, Lab + challenges heavy, Non-proctored, Exam 180 din valid, Job ke liye powerful    |
+| eMAPT             | $199 (2 attempts)                        | Mobile app testing focused, Labs, MCQ + practical, Lab access, Flexible attempt                                | Job ke liye demand, Value in mobile app security                                                          |
+| CRTO (Red Team)   | $99 (₹11,543), Pro labs $49/month         | HackTheBox pro labs, Rastalab ka use, Red teaming, Practical scenarios, Advanced red team focus                 | Exam crack karne ke liye lab use zaroori, Red team operator certification                                   |
+| CPTS              | $490                                     | Practical + theory, Next-gen OSCP alternative, Scope future me badhega                                         | Newer cert, Job market value increasing, Market me demand barh rahi hai                                   |
+
+---
+### Important Points & Advice
+
+- Black Friday Sale (28 Nov 2025): Sabse lowest price isi period pe milta hai, to purchase isi week me karo.
+- Minimum combo (eWPTX + eMAPT) job ke liye essential hai – dono aapko web + mobile coverage denge, recruiter me value add hoga.
+- eWPTX lene ka sir ne recommend kiya hai, specially Black Friday sale ke time par.
+- All exams me 180 days validity milti hai; 14 days ke andar retake free hai, agar pehle attempt pe report submit kar di.
+- Job lagte hi har saal ek naya certification add karo for best career growth – yeh approach industry me recommended hai.
+
+***
+
+---
