@@ -42,11 +42,11 @@ The combination of eWPTX, eMAPT, and CRTO certifications offers highly specializ
 ---
 
 
-**CRT: CREST Registered Tester vs CPSA: CREST Practitioner Security Analyst**
+# **CRT: CREST Registered Tester vs CPSA: CREST Practitioner Security Analyst**
 
 CRT (CREST Registered Tester) and CPSA (CREST Practitioner Security Analyst) are consecutive certifications in the CREST penetration testing pathway, aimed at validating different levels of expertise in cybersecurity assessments.
 
-### CPSA: CREST Practitioner Security Analyst
+## CPSA: CREST Practitioner Security Analyst
 
 - **Level:** Entry-level certification.
 - **Purpose:** Assesses foundational knowledge and understanding of penetration testing, including core principles, basic methodologies, and ability to perform infrastructure and web app vulnerability scans.
@@ -60,7 +60,7 @@ CRT (CREST Registered Tester) and CPSA (CREST Practitioner Security Analyst) are
   - Networking and assessment management.
 - **Audience:** Practitioners with ~1 year experience in network/server administration entering the cybersecurity field.
 
-### CRT: CREST Registered Tester
+## CRT: CREST Registered Tester
 
 - **Level:** Intermediate certification (must be taken after passing CPSA).
 - **Purpose:** Validates hands-on penetration testing skills at an intermediate level, including real-world practical assessments of infrastructure and web applications.
