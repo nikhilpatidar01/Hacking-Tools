@@ -51,7 +51,7 @@
    ```
    - Password for 'https://nikhilpatidar01@github.com':
    ```bash
-   Password - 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
+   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
    ```
 
 7. **GitHub Pe PR Banao, Saare Checks/Status Dekho**
