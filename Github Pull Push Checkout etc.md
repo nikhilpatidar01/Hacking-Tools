@@ -12,6 +12,15 @@
    ```
    _Ya jo branch banana/checkout karna ho, vo yahan likho_
 
+   > Brach kon si check karne ke liye 
+   ```bash
+   git branch --show-current
+   ```
+   > Brack Switch karne ke liye 
+   ```bash
+   git checkout main
+
+   ```
 3. **Repo Main Folder Me Jao**
    ```bash
    cd ~/nuclei-templates
