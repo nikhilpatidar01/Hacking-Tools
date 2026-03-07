@@ -1,7 +1,7 @@
 
 # 1️⃣ Interview Introduction
 
-> Hello Sir/Ma’am,
+> Hello Sir/Ma’am, First of all, thank you for giving me this opportunity to introduce myself.
 > My name is Nikhil Patidar and I am from Indore, Madhya Pradesh.
 > I completed my B.Com from Devi Ahilya Vishwavidyalaya and later pursued PGDCA from Makhanlal Chaturvedi University.
 >
