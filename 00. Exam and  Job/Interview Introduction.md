@@ -3,7 +3,7 @@
 
 > Hello Sir/Ma’am, First of all, thank you for giving me this opportunity to introduce myself.
 > My name is Nikhil Patidar and I am from Indore, Madhya Pradesh.
-> I completed my B.Com from Devi Ahilya Vishwavidyalaya and later pursued PGDCA from Makhanlal Chaturvedi University.
+> I have completed my B.Com from Devi Ahilya Vishwavidyalaya and later pursued PGDCA from Makhanlal Chaturvedi University.
 >
 > I am currently focused on cybersecurity, especially Web Application Penetration Testing.
 > I have completed more than 100 labs on TryHackMe and practiced extensively on PortSwigger Web Security Academy.
@@ -15,8 +15,6 @@
 > I have hands-on experience with tools like Burp Suite, Nmap, Wireshark, Nikto, and Metasploit.
 >
 > My goal is to build strong expertise in VAPT and contribute to securing real-world applications.
-
-इस introduction को **याद कर लो** — 90% interview यहीं से शुरू होता है।
 
 ---
 
