@@ -385,7 +385,48 @@ DDoS protection
 
 ---
 
-# 13. Rate Yourself from 1-10
+# 13 **Authentication vs Authorization**
+
+## **1. Authentication (AuthN)**
+Authentication ka matlab hai **user ki identity verify karna**. System check karta hai ki user sach me wahi hai ya nahi.
+
+**Example:**
+User website par login karta hai username aur password se. Agar password sahi hai to system confirm karta hai ki ye wahi user hai.
+
+Example:
+
+* Gmail login (email + password)
+* ATM card + PIN
+
+Is stage par system sirf ye verify karta hai **user kaun hai**.
+
+
+## **2. Authorization (AuthZ)**
+Authorization ka matlab hai **user ko kya permission milegi**. System decide karta hai user kya access kar sakta hai.
+
+**Example:**
+Ek website me different roles hote hain:
+
+* **Admin** – users delete aur edit kar sakta hai
+* **Editor** – content edit kar sakta hai
+* **Viewer** – sirf content dekh sakta hai
+
+Yaha authorization decide karta hai ki user **kya kar sakta hai**.
+
+
+## **Short Difference**
+
+Authentication → Who are you?
+Authorization → What can you do?
+
+Example flow:
+
+1. Login with username and password → **Authentication**
+2. Admin panel access milna → **Authorization**
+
+---
+
+# 14. Rate Yourself from 1-10
 
 Interview me **overconfident nahi lagna chahiye**.
 
@@ -396,3 +437,4 @@ I would rate myself **7 out of 10**.
 Because I have a strong understanding of **web application security and OWASP vulnerabilities**, but I am continuously learning and improving my skills through **CTF challenges, bug bounty programs, and practical labs**.
 
 ---
+
