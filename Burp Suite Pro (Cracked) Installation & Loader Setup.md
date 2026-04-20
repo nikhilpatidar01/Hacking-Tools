@@ -271,3 +271,7 @@ If you want to explore alternate setup or older versions:
 
 ---
 
+
+Windows+Linux Both Crack Installtion [https://github.com/xiv3r/Burpsuite-Professional](https://github.com/xiv3r/Burpsuite-Professional)
+
+---
